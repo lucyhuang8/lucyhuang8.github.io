@@ -494,7 +494,10 @@ footer {
     -webkit-backface-visibility: hidden;
     backface-visibility: hidden;
 }
-.card-back { overflow: hidden; }
+.card-back { 
+    transform: rotateY(180deg);
+    overflow: hidden; 
+}
 .card-back img {
     display: block;
     width: 100%;
