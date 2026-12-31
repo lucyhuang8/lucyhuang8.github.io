@@ -494,11 +494,11 @@ footer {
     -webkit-backface-visibility: hidden;
     backface-visibility: hidden;
 }
-.card-back { transform: rotateY(180deg); }
-.project-card:hover .card-front,
-.project-card:hover .card-back { border-color: var(--accent-teal); }
+.card-back { overflow: hidden; }
 .card-back img {
+    display: block;
     width: 100%;
+    max-width: 100%;
     height: 180px;
     object-fit: cover;
     border-radius: var(--radius-modern);
